@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Dashboard de rendimiento para influencer: comisiones, conversion, engagement y retorno por plataforma y producto."
+    />
+    <title>Dashboard de Influencer | Rendimiento y Conversion</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="min-h-screen bg-slate-100 text-slate-900 antialiased">
+    <header class="border-b border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl px-4 py-4 sm:px-6 lg:px-8">
+        <nav aria-label="Navegacion principal" class="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <div>
+            <p class="text-sm font-medium uppercase tracking-wide text-cyan-700">Reporte consolidado</p>
+            <h1 class="text-2xl font-bold tracking-tight sm:text-3xl">Impacto de anuncios y conversion por red social</h1>
+          </div>
+          <ul class="flex flex-wrap items-center gap-2 text-sm font-medium text-slate-700">
+            <li><a class="rounded-md bg-slate-900 px-3 py-2 text-white" href="#kpis">KPIs</a></li>
+            <li><a class="rounded-md bg-white px-3 py-2 ring-1 ring-slate-300" href="#drivers">Drivers</a></li>
+            <li><a class="rounded-md bg-white px-3 py-2 ring-1 ring-slate-300" href="#operativo">Operativo</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="mx-auto flex max-w-7xl flex-col gap-6 px-4 py-6 sm:px-6 lg:gap-8 lg:px-8 lg:py-8">
+      <section id="kpis" aria-labelledby="kpis-title" class="space-y-4">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <h2 id="kpis-title" class="text-xl font-semibold tracking-tight sm:text-2xl">1. KPIs principales</h2>
+          <p class="text-sm text-slate-600">Comision por venta: 15%. Productos: A (50 EUR), B (120 EUR), C (80 EUR).</p>
+        </div>
+
+        <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+            <h3 class="text-sm font-medium text-slate-600">Comisiones totales (mes)</h3>
+            <p class="mt-2 text-3xl font-bold">1,890 EUR</p>
+            <p class="mt-2 text-sm text-emerald-700">+12.4% vs mes anterior</p>
+          </article>
+
+          <article class="rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+            <h3 class="text-sm font-medium text-slate-600">Tasa de conversion global</h3>
+            <p class="mt-2 text-3xl font-bold">4.0%</p>
+            <p class="mt-2 text-sm text-slate-600">1,080 conversiones / 27,000 de alcance</p>
+          </article>
+
+          <article class="rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200 sm:col-span-2 lg:col-span-1">
+            <h3 class="text-sm font-medium text-slate-600">ROAS global</h3>
+            <p class="mt-2 text-3xl font-bold">3.5x</p>
+            <p class="mt-2 text-sm text-slate-600">6,300 EUR ingresos / 1,800 EUR costes</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="drivers" aria-labelledby="drivers-title" class="space-y-4">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <h2 id="drivers-title" class="text-xl font-semibold tracking-tight sm:text-2xl">2. Drivers del resultado</h2>
+          <p class="text-sm text-slate-600">Factores que explican conversion y retorno por canal y producto.</p>
+        </div>
+
+        <div class="grid gap-4 lg:grid-cols-3">
+          <article class="rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+            <h3 class="text-base font-semibold">Funnel de conversion</h3>
+            <ul class="mt-4 space-y-3 text-sm">
+              <li class="flex items-center justify-between rounded-lg bg-slate-50 px-3 py-2">
+                <span>Alcance total</span>
+                <strong>27,000</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-lg bg-slate-50 px-3 py-2">
+                <span>Clics</span>
+                <strong>4,320 (16.0%)</strong>
+              </li>
+              <li class="flex items-center justify-between rounded-lg bg-slate-50 px-3 py-2">
+                <span>Conversiones</span>
+                <strong>1,080 (25.0% de clics)</strong>
+              </li>
+            </ul>
+          </article>
+
+          <article class="rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+            <h3 class="text-base font-semibold">Rendimiento por plataforma</h3>
+            <ul class="mt-4 space-y-3 text-sm" aria-label="ROAS por plataforma">
+              <li class="rounded-lg bg-slate-50 px-3 py-2">
+                <p class="flex items-center justify-between"><span>Instagram</span><strong>ROAS 3.6x</strong></p>
+                <p class="mt-1 text-slate-600">2,880 EUR ingresos / 800 EUR coste</p>
+              </li>
+              <li class="rounded-lg bg-slate-50 px-3 py-2">
+                <p class="flex items-center justify-between"><span>TikTok</span><strong>ROAS 3.6x</strong></p>
+                <p class="mt-1 text-slate-600">2,160 EUR ingresos / 600 EUR coste</p>
+              </li>
+              <li class="rounded-lg bg-slate-50 px-3 py-2">
+                <p class="flex items-center justify-between"><span>YouTube</span><strong>ROAS 3.2x</strong></p>
+                <p class="mt-1 text-slate-600">1,260 EUR ingresos / 400 EUR coste</p>
+              </li>
+            </ul>
+          </article>
+
+          <article class="rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200 lg:col-span-1">
+            <h3 class="text-base font-semibold">Rendimiento por producto</h3>
+            <ul class="mt-4 space-y-3 text-sm" aria-label="Comision y conversion por producto">
+              <li class="rounded-lg bg-slate-50 px-3 py-2">
+                <p class="flex items-center justify-between"><span>Producto A</span><strong>540 EUR comision</strong></p>
+                <p class="mt-1 text-slate-600">360 ventas | conversion 4.5%</p>
+              </li>
+              <li class="rounded-lg bg-slate-50 px-3 py-2">
+                <p class="flex items-center justify-between"><span>Producto B</span><strong>900 EUR comision</strong></p>
+                <p class="mt-1 text-slate-600">500 ventas | conversion 3.3%</p>
+              </li>
+              <li class="rounded-lg bg-slate-50 px-3 py-2">
+                <p class="flex items-center justify-between"><span>Producto C</span><strong>450 EUR comision</strong></p>
+                <p class="mt-1 text-slate-600">220 ventas | conversion 4.1%</p>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="operativo" aria-labelledby="operativo-title" class="space-y-4">
+        <div class="flex flex-col gap-2 sm:flex-row sm:items-end sm:justify-between">
+          <h2 id="operativo-title" class="text-xl font-semibold tracking-tight sm:text-2xl">3. Detalle operacional</h2>
+          <p class="text-sm text-slate-600">Tablas de productos, plataformas, campanas y alertas para accion inmediata.</p>
+        </div>
+
+        <div class="grid gap-4 lg:grid-cols-2">
+          <article class="overflow-x-auto rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+            <h3 class="text-base font-semibold">Tabla de productos</h3>
+            <table class="mt-4 w-full min-w-full text-left text-sm">
+              <caption class="sr-only">Rendimiento por producto con precio, conversiones, comisiones y ROI</caption>
+              <thead>
+                <tr class="border-b border-slate-200 text-slate-700">
+                  <th scope="col" class="py-2 pr-3 font-semibold">Producto</th>
+                  <th scope="col" class="py-2 pr-3 font-semibold">Precio</th>
+                  <th scope="col" class="py-2 pr-3 font-semibold">Conversiones</th>
+                  <th scope="col" class="py-2 pr-3 font-semibold">Comision</th>
+                  <th scope="col" class="py-2 font-semibold">ROI</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-b border-slate-100">
+                  <th scope="row" class="py-2 pr-3 font-medium">Producto A</th>
+                  <td class="py-2 pr-3">50 EUR</td>
+                  <td class="py-2 pr-3">360</td>
+                  <td class="py-2 pr-3">540 EUR</td>
+                  <td class="py-2">2.9x</td>
+                </tr>
+                <tr class="border-b border-slate-100">
+                  <th scope="row" class="py-2 pr-3 font-medium">Producto B</th>
+                  <td class="py-2 pr-3">120 EUR</td>
+                  <td class="py-2 pr-3">500</td>
+                  <td class="py-2 pr-3">900 EUR</td>
+                  <td class="py-2">3.8x</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 pr-3 font-medium">Producto C</th>
+                  <td class="py-2 pr-3">80 EUR</td>
+                  <td class="py-2 pr-3">220</td>
+                  <td class="py-2 pr-3">450 EUR</td>
+                  <td class="py-2">3.1x</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="overflow-x-auto rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+            <h3 class="text-base font-semibold">Tabla de plataformas</h3>
+            <table class="mt-4 w-full min-w-full text-left text-sm">
+              <caption class="sr-only">Alcance, engagement, conversiones y retorno por plataforma</caption>
+              <thead>
+                <tr class="border-b border-slate-200 text-slate-700">
+                  <th scope="col" class="py-2 pr-3 font-semibold">Plataforma</th>
+                  <th scope="col" class="py-2 pr-3 font-semibold">Alcance</th>
+                  <th scope="col" class="py-2 pr-3 font-semibold">Engagement</th>
+                  <th scope="col" class="py-2 pr-3 font-semibold">Conv.</th>
+                  <th scope="col" class="py-2 font-semibold">ROAS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-b border-slate-100">
+                  <th scope="row" class="py-2 pr-3 font-medium">Instagram</th>
+                  <td class="py-2 pr-3">12,000</td>
+                  <td class="py-2 pr-3">6.7%</td>
+                  <td class="py-2 pr-3">510</td>
+                  <td class="py-2">3.6x</td>
+                </tr>
+                <tr class="border-b border-slate-100">
+                  <th scope="row" class="py-2 pr-3 font-medium">TikTok</th>
+                  <td class="py-2 pr-3">9,000</td>
+                  <td class="py-2 pr-3">8.2%</td>
+                  <td class="py-2 pr-3">390</td>
+                  <td class="py-2">3.6x</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 pr-3 font-medium">YouTube</th>
+                  <td class="py-2 pr-3">6,000</td>
+                  <td class="py-2 pr-3">5.4%</td>
+                  <td class="py-2 pr-3">180</td>
+                  <td class="py-2">3.2x</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+        </div>
+
+        <div class="grid gap-4 lg:grid-cols-2">
+          <article class="overflow-x-auto rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+            <h3 class="text-base font-semibold">Tabla de campanas</h3>
+            <table class="mt-4 w-full min-w-full text-left text-sm">
+              <caption class="sr-only">Resultados por campana con fecha, plataforma y rendimiento</caption>
+              <thead>
+                <tr class="border-b border-slate-200 text-slate-700">
+                  <th scope="col" class="py-2 pr-3 font-semibold">Campana</th>
+                  <th scope="col" class="py-2 pr-3 font-semibold">Fecha</th>
+                  <th scope="col" class="py-2 pr-3 font-semibold">Producto</th>
+                  <th scope="col" class="py-2 pr-3 font-semibold">Plataforma</th>
+                  <th scope="col" class="py-2 font-semibold">Resultado</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="border-b border-slate-100">
+                  <th scope="row" class="py-2 pr-3 font-medium">Lanzamiento A</th>
+                  <td class="py-2 pr-3">03-06-2026</td>
+                  <td class="py-2 pr-3">Producto A</td>
+                  <td class="py-2 pr-3">Instagram</td>
+                  <td class="py-2">156 ventas</td>
+                </tr>
+                <tr class="border-b border-slate-100">
+                  <th scope="row" class="py-2 pr-3 font-medium">Oferta B</th>
+                  <td class="py-2 pr-3">06-06-2026</td>
+                  <td class="py-2 pr-3">Producto B</td>
+                  <td class="py-2 pr-3">TikTok</td>
+                  <td class="py-2">220 ventas</td>
+                </tr>
+                <tr>
+                  <th scope="row" class="py-2 pr-3 font-medium">Review C</th>
+                  <td class="py-2 pr-3">08-06-2026</td>
+                  <td class="py-2 pr-3">Producto C</td>
+                  <td class="py-2 pr-3">YouTube</td>
+                  <td class="py-2">92 ventas</td>
+                </tr>
+              </tbody>
+            </table>
+          </article>
+
+          <article class="rounded-xl bg-white p-4 shadow-sm ring-1 ring-slate-200">
+            <h3 class="text-base font-semibold">Alertas y oportunidades</h3>
+            <ul class="mt-4 space-y-3 text-sm" aria-label="Alertas de rendimiento">
+              <li class="rounded-lg border border-amber-200 bg-amber-50 px-3 py-2 text-amber-900">
+                Caida de conversion en YouTube: de 3.6% a 3.0% en 7 dias.
+              </li>
+              <li class="rounded-lg border border-emerald-200 bg-emerald-50 px-3 py-2 text-emerald-900">
+                Pico positivo en TikTok para Producto B: +18% en conversiones.
+              </li>
+              <li class="rounded-lg border border-cyan-200 bg-cyan-50 px-3 py-2 text-cyan-900">
+                Oportunidad: aumentar presupuesto en Instagram para Producto A (mejor conversion del producto).
+              </li>
+              <li class="rounded-lg border border-slate-200 bg-slate-50 px-3 py-2 text-slate-800">
+                Top actual: producto con mas ingresos = Producto B, plataforma con mejor engagement = TikTok.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
